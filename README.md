@@ -53,5 +53,13 @@ PAYOO is a smart Mobile Financial Services (MFS) interface that provides a seaml
     
 </table>
 
+## 🛠️ Built With
+
+- HTML5
+- Tailwind CSS
+- DaisyUI
+- JavaScript (ES6)
+- Git & GitHub
+
 
 
