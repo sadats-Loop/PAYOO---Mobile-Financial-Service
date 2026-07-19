@@ -1,33 +1,20 @@
-document.getElementById("bill-Btn").addEventListener("click", function () {
-    console.log("Button clicked");
+//get bonus
+//coupon code enter
+document.getElementById("bonus-Btn").addEventListener("click", function() {
+console.log("bonus button clicked");
+const bonusinput = document.getElementById("coupon-input").value;
+const couponNumber = bonusinput;
+console.log(couponNumber);
 
-    // Get Bill
-    const bill = getValueFromInput("bill-type");
-    if (bill === "Select") {
-        alert("Please select a bill");
-        return;
-    }
+//verify the coupon code
+if(couponNumber === "sadat is a good boy") {
+     alert("Congratulations");
 
-    // Get biller Number
-    const billno = getValueFromInput("bill-number");
-    if (billno.length !== 11) {
-        alert("Invalid account number");
-        return;
-    }
-
-    // Get Amount
-    const amount = Number(getValueFromInput("bill-amount"));
-    const newBalance = getBalance() - amount;
-
-    // Get PIN
-    const pin = getValueFromInput("bill-pin");
-
-    if (pin === "1234") {
-        alert("Bill paid");
-
-        // Set Balance
-        setBalance(newBalance);
-        // current time
+     //add 500 taka into the main account
+      const currentBalance= getBalance();
+    const newBalance = currentBalance + 500;
+    setBalance(newBalance);
+     // current time
         const now = new Date();
 
 const time = now.toLocaleTimeString([], {
@@ -50,12 +37,12 @@ const time = now.toLocaleTimeString([], {
             <!-- Left Side -->
             <div class="flex items-center gap-3">
                 <div class="w-10 h-10 rounded-full bg-base-200 flex items-center justify-center">
-                    <img src="./Assets/opt-5.png" alt="Transaction" class="w-5 h-5">
+                    <img src="./images/opt-4.png" alt="Transaction" class="w-5 h-5">
                 </div>
 
                 <div>
                     <h4 class="font-bold text-[20px] leading-none">
-                        Bill Paid
+                        Bonus Added
                     </h4>
                     <p class="text-sm text-gray-500">
                 Today ${time}
@@ -80,11 +67,20 @@ const time = now.toLocaleTimeString([], {
         // 4. history container a new div ta append korbpo
 
         history.prepend(newHistory);
-    } else {
-        alert("Invalid PIN");
-        return;
-    }
-});
+    return;
+
 
     
+} else {
+    alert("Invalid Coupon");
+    return;
+}
 
+
+
+
+
+
+
+
+});

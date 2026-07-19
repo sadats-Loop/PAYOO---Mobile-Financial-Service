@@ -51,7 +51,7 @@ const time = now.toLocaleTimeString([], {
             <!-- Left Side -->
             <div class="flex items-center gap-3">
                 <div class="w-10 h-10 rounded-full bg-base-200 flex items-center justify-center">
-                    <img src="./Assets/opt-2.png" alt="Transaction" class="w-5 h-5">
+                    <img src="./images/opt-2.png" alt="Transaction" class="w-5 h-5">
                 </div>
 
                 <div>
